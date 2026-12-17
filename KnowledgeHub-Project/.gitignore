@@ -1,0 +1,17 @@
+.env
+.venv/
+.genai/
+
+__pycache__/
+*.pyc
+.pytest_cache/
+.ipynb_checkpoints/
+
+chroma_db/
+chroma_db_backup/
+
+data/processed/
+*.sqlite
+*.sqlite3
+
+models/

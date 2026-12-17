@@ -1,0 +1,12 @@
+rank-bm25
+sentence-transformers
+fastapi 
+uvicorn
+networkx
+pdfplumber
+langgraph
+langgraph-checkpoint-sqlite
+mcp==1.25.0
+google_adk
+streamlit 
+requests
